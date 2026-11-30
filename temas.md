@@ -54,7 +54,7 @@ más allá de nuestro sistema solar.
 
 
 
-!Disco de oro voyager](capturas/voyager.png){: width="300"}
+(capturas/voyager.png){: width="300"}
 *NASA/JPL. Imagen: NASAJPL, ((https://commons.wikimedia.org/w/index.php?search=voyager+1&title=Special%3AMediaSearch&type=image))*
 
 **Mi Disco de Oro 2026**
