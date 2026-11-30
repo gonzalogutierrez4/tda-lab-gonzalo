@@ -52,7 +52,9 @@ más allá de nuestro sistema solar.
 | Lo que tarda su señal en llegar | 24 horas |
 | Años de viaje | 49 años |
 
-!Disco de oro voyager](capturas/voyager.jpg){: width="300"}
+
+
+!Disco de oro voyager](capturas/voyager.png){: width="300"}
 *NASA/JPL. Imagen: NASAJPL, ((https://commons.wikimedia.org/w/index.php?search=voyager+1&title=Special%3AMediaSearch&type=image))*
 
 **Mi Disco de Oro 2026**
